@@ -1,0 +1,8 @@
+# common data file: large, and not part of the submission
+data/*.mat
+__pycache__/
+.venv/
+.DS_Store
+*.zip
+# intermediate PDF exports of the chats are not submitted
+conversations/*.pdf
